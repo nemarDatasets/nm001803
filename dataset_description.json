@@ -1,0 +1,20 @@
+{
+  "Name": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Scarpelli, Serena",
+    "De Gennaro, Luigi"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.14899506.v1",
+      "Version": "1.0.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
