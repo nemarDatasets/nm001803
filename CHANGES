@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Scrubbed acquisition dates from *_scans.tsv (acq_time set to n/a).
+  - Added README.md (replaces README); documented 63 recordings, 21 channels, 128 Hz, directory layout, and ethics statement.
+  - Replaced unsupported exemption ethics claim with Institutional Ethics Committee statement; pinned SourceDatasets to 1.0.0 record.
+  - Replaced LICENSE with official NEMAR CC-BY-4.0 text.
+1.0.0	2026-12-17
   - Initial BIDS conversion from 10.6084/m9.figshare.14899506.v1.

@@ -2,7 +2,7 @@
   "Name": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Scarpelli, Serena",
@@ -10,11 +10,15 @@
   ],
   "SourceDatasets": [
     {
+      "DOI": "10.6084/m9.figshare.14899506.v1",
       "URL": "https://doi.org/10.6084/m9.figshare.14899506.v1",
       "Version": "1.0.0"
     }
   ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.14899506.v1"
+  ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "The protocol of the present study was approved by the local Institutional Ethics Committee (Sapienza University of Rome) and was conducted in accordance with the Declaration of Helsinki; all subjects gave prior written informed consent for the collection and treatment of data (https://doi.org/10.6084/m9.figshare.14899506.v1)."
   ]
 }
