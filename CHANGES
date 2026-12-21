@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Updated EOG and EMG channel types across all 63 *_channels.tsv files and set EEGChannelCount=19, EOGChannelCount=1, EMGChannelCount=1 across all 63 *_eeg.json sidecars to match README.md.
+
 1.0.1	2026-12-20
   - Scrubbed acquisition dates from *_scans.tsv (acq_time set to n/a).
   - Added README.md (replaces README); documented 63 recordings, 21 channels, 128 Hz, directory layout, and ethics statement.

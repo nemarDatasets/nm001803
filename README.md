@@ -6,7 +6,7 @@ This BIDS dataset is a conversion of the DeGennaro_YoungAdults EEG sleep dataset
 
 - Participants: 63 (`sub-01` to `sub-63`), one recording each.
 - Recordings: 63 BrainVision EEG recordings (`.vhdr` header, `.vmrk` marker, `.eeg` binary data), 5.2542 hours in total.
-- Channels: 21 per recording (19 EEG channels, plus EOG and EMG).
+- Channels: 21 per recording (19 EEG channels, 1 EOG channel, and 1 EMG channel).
 - Sampling rate: 128 Hz.
 - Equipment: Brain Products, recorded with a VEGA 24 polygraph.
 

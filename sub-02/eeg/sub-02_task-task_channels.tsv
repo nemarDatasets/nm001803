@@ -18,5 +18,5 @@ F7	EEG	µV	0.0	64.0	ElectroEncephaloGram	128.0	good	n/a
 F8	EEG	µV	0.0	64.0	ElectroEncephaloGram	128.0	good	n/a
 Fp1	EEG	µV	0.0	64.0	ElectroEncephaloGram	128.0	good	n/a
 Fp2	EEG	µV	0.0	64.0	ElectroEncephaloGram	128.0	good	n/a
-EOG	EEG	µV	0.0	64.0	ElectroEncephaloGram	128.0	good	n/a
-EMG	EEG	µV	0.0	64.0	ElectroEncephaloGram	128.0	good	n/a
+EOG	EOG	µV	0.0	64.0	ElectroOculoGram	128.0	good	n/a
+EMG	EMG	µV	0.0	64.0	ElectroMyoGram	128.0	good	n/a

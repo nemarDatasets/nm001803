@@ -9,10 +9,10 @@
     "EEGReference": "n/a",
     "EEGGround": "n/a",
     "EEGPlacementScheme": "n/a",
-    "EEGChannelCount": 21,
-    "EOGChannelCount": 0,
+    "EEGChannelCount": 19,
+    "EOGChannelCount": 1,
     "ECGChannelCount": 0,
-    "EMGChannelCount": 0,
+    "EMGChannelCount": 1,
     "MiscChannelCount": 0,
     "TriggerChannelCount": 0
 }
