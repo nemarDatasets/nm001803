@@ -20,7 +20,7 @@ The protocol of the present study was approved by the local Institutional Ethics
 
 ## Directory layout
 
-- `dataset_description.json`: BIDS dataset metadata (version 1.0.3, CC-BY-4.0, source record pinned to 1.0.0).
+- `dataset_description.json`: BIDS dataset metadata (version 1.0.5, CC-BY-4.0, source record pinned to 1.0.0).
 - `participants.tsv` and `participants.json`: one row per participant (`sub-01` to `sub-63`).
 - `LICENSE`: CC-BY-4.0 license text.
 - `CHANGES`: version history.

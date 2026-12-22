@@ -1,3 +1,6 @@
+1.0.5	2026-12-22
+  - Updated README.md Directory layout version note to 1.0.5 to match dataset_description.json and CHANGES.
+
 1.0.4	2026-12-22
   - Reconciled derivatives/neuralreport/report.html annex pointer to the verified S3 object, scrubbed scheduler metadata in derivatives/neuralreport/summary.json, and bumped Version to 1.0.4.
 
