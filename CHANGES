@@ -1,3 +1,6 @@
+1.0.11	2026-12-26
+	- Corrected README.md to state that participants.tsv contains participant_id, age, sex, hand, weight, and height (sleep-stage and dream-recall outcomes remain omitted).
+
 1.0.10	2026-12-26
 	- Removed unused column descriptions from participants.json so it matches the columns present in participants.tsv, and updated README.md version reference to 1.0.10.
 
