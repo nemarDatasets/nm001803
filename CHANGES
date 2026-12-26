@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+	- Documented the exact technical reason for the 2 missing upstream recordings in README.md (MD5-verified Dream_YoungAdults.zip fails ZIP integrity checks on 3 of 65 EDF entries: 1 Bad CRC-32 and 2 Bad magic number errors).
+
 1.0.7	2026-12-26
 	- Disclosed in README.md that 63 of the 65 upstream recordings are included in this deposit (2 omitted during conversion) and updated the README version reference to 1.0.7.
 
