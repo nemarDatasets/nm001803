@@ -1,3 +1,6 @@
+1.0.9	2026-12-26
+	- Clarified in README.md that the 1 Bad CRC-32 error causes 2 cascading header errors in zipfile.testzip() (leaving 63 of 65 recordings included), and noted that sleep-stage and dream-recall outcomes are omitted (retained in upstream Records.csv).
+
 1.0.8	2026-12-26
 	- Documented the exact technical reason for the 2 missing upstream recordings in README.md (MD5-verified Dream_YoungAdults.zip fails ZIP integrity checks on 3 of 65 EDF entries: 1 Bad CRC-32 and 2 Bad magic number errors).
 
