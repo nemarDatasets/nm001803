@@ -1,3 +1,6 @@
+1.0.12	2026-12-26
+	- Clarified in README.md that 2 of the 3 ZIP-flagged entries had corrupt local headers (omitted, leaving 63 of 65 recordings) and the 3rd entry (trailing CRC-32 warning) is included among the 63 recordings.
+
 1.0.11	2026-12-26
 	- Corrected README.md to state that participants.tsv contains participant_id, age, sex, hand, weight, and height (sleep-stage and dream-recall outcomes remain omitted).
 
