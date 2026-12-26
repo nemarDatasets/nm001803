@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
-  "description": "Raw BIDS conversion of a sleep EEG dataset from the DREAM (Dream EEG and Mentation) collection, containing 62 young adult participants. Each participant has a roughly 5-minute BrainVision recording of the last minutes of REM or stage 2 sleep before a provoked morning awakening, recorded with 19 EEG channels plus EOG and EMG. The data were collected to study sleep EEG activity related to subsequent dream recall.",
-  "methods_description": "Participants slept in the laboratory for two consecutive nights (adaptation and baseline). Recordings were made with a VEGA 24 polygraph (Esaote Biomedica) at 128 Hz, using 19 10-20 system EEG channels, horizontal EOG and submental EMG, referenced to averaged mastoids. The final 5 minutes of REM or stage 2 sleep before a provoked morning awakening were retained and converted from EDF to BrainVision format without filtering, re-referencing or resampling.",
+  "description": "Sleep EEG recordings from 62 young adult university students in the DREAM (Dream EEG and Mentation) collection. Each participant contributed a roughly 5-minute recording of the last REM or stage 2 sleep period before a provoked morning awakening, following adaptation and baseline nights in the laboratory. The data comprise 19 EEG channels plus EOG and EMG, converted to BIDS in BrainVision format.",
+  "methods_description": "Participants slept in the laboratory for two consecutive nights (adaptation and baseline). Recordings were made with a VEGA 24 polygraph (Esaote Biomedica) using 19 10-20 EEG channels, horizontal EOG and submental EMG, referenced to averaged mastoids and sampled at 128 Hz. Analog filters were applied during acquisition. The source EDF files were converted to BrainVision format without additional filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,21 +15,21 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "dreaming"
+      "term": "sleep"
     },
     {
       "term": "REM sleep"
     },
     {
+      "term": "dreaming"
+    },
+    {
       "term": "dream recall"
     },
     {
-      "term": "young adults"
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     }
   ],
   "related_identifiers": [
@@ -60,7 +60,7 @@
     "eeg"
   ],
   "sizes": [
-    "194 MB (128 files)"
+    "191 MB (63 files)"
   ],
   "formats": [
     ".eeg",
@@ -72,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e60a10e239cd67ee398df66e8097455fa9c3cc7f9ed4c1409a232abd66748832"
+  "source_hash": "17425b6e84accb7b64fef0671735bed48a3c1fbb8864800d7a5a0a8e4e9ded0b"
 }
