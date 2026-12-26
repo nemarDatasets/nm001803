@@ -1,3 +1,6 @@
+1.0.15	2026-12-26
+	- Fixed remaining "63 recordings" reference in README.md to 62 and noted that subjects cannot be matched back to upstream filenames without a crosswalk.
+
 1.0.14	2026-12-26
 	- Removed damaged recording sub-22 (upstream DG05.edf: CRC-32 failure and ~300x noise jumps from 185-315 s); updated participant/recording counts to 62 (5.1665 h total) in README.md and participants.tsv.
 	- Removed unsourced "Sapienza University of Rome" committee name from EthicsApprovals and README.md so the ethics text matches the source record verbatim.

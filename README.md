@@ -20,7 +20,7 @@ The protocol of the present study was approved by the local Institutional Ethics
 
 ## Directory layout
 
-- `dataset_description.json`: BIDS dataset metadata (version 1.0.14, CC-BY-4.0, source record pinned to 1.0.0).
+- `dataset_description.json`: BIDS dataset metadata (version 1.0.15, CC-BY-4.0, source record pinned to 1.0.0).
 - `participants.tsv` and `participants.json`: one row per participant (`sub-01` to `sub-63` (excluding `sub-22`)).
 - `LICENSE`: CC-BY-4.0 license text.
 - `CHANGES`: version history.
@@ -32,3 +32,4 @@ The protocol of the present study was approved by the local Institutional Ethics
 
 Sleep-stage labels (REM vs. Stage 2) and dream-recall outcomes are not included in this BIDS deposit (`participants.tsv` contains `participant_id`, `age`, `sex`, `hand`, `weight`, and `height`); they remain available in `Records.csv` in the upstream Figshare archive.
 
+Note: No `sub-*` to upstream filename crosswalk is retained for de-identification, so individual BIDS subjects cannot be matched back to upstream archive filenames.
