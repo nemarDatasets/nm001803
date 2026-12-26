@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001803-blue)](https://doi.org/10.82901/nemar.nm001803)
+
 # DeGennaro_YoungAdults (Scarpelli et al., 2023)
 
 This raw BIDS dataset is a conversion of the DeGennaro_YoungAdults sleep EEG dataset from the DREAM (Dream EEG and Mentation) collection. It contains 62 participants, each with one BrainVision recording of about 5 minutes (5.17 hours in total).
