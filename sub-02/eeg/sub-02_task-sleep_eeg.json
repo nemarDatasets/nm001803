@@ -1,0 +1,32 @@
+{
+  "TaskName": "sleep",
+  "Manufacturer": "Esaote Biomedica",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 128.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 299.9921875,
+  "RecordingType": "continuous",
+  "EEGReference": "averaged mastoids",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "VEGA 24",
+  "TaskDescription": "Last 5 minutes of REM or stage 2 sleep before a provoked morning awakening on the second laboratory night.",
+  "HardwareFilters": {
+    "EEG": {
+      "HighPassTimeConstantSeconds": 0.3,
+      "LowPassCutoffHz": 30
+    },
+    "EOG": {
+      "HighPassTimeConstantSeconds": 1
+    },
+    "EMG": {
+      "HighPassTimeConstantSeconds": 0.03
+    }
+  }
+}

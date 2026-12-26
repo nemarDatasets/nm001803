@@ -2,7 +2,7 @@
   "Name": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.15",
+  "Version": "1.0.16",
   "License": "CC-BY-4.0",
   "Authors": [
     "Scarpelli, Serena",
@@ -16,9 +16,10 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.14899506.v1"
+    "https://doi.org/10.6084/m9.figshare.14899506.v1",
+    "Marzano, C., Ferrara, M., Mauro, F., Moroni, F., Gorgoni, M., Tempesta, D., Cipolli, C., & De Gennaro, L. (2011). Recalling and forgetting dreams: theta and alpha oscillations during sleep predict subsequent dream recall. Journal of Neuroscience, 31(18), 6674-6683. https://doi.org/10.1523/JNEUROSCI.0412-11.2011"
   ],
   "EthicsApprovals": [
-    "The protocol of the present study was approved by the local Institutional Ethics Committee and was conducted in accordance with the Declaration of Helsinki; all subjects gave prior written informed consent for the collection and treatment of data (https://doi.org/10.6084/m9.figshare.14899506.v1)."
+    "The protocol of the present study was approved by the local Institutional Ethics Committee and was conducted in accordance with the Declaration of Helsinki. All subjects had previously given their written informed consent for the collection and treatment of data."
   ]
 }

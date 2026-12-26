@@ -1,3 +1,10 @@
+1.0.16	2026-12-26
+	- Corrected README.md: 62 of the 65 source recordings are included; rewrote the source, exclusion, protocol and file sections.
+	- Replaced the paraphrased ethics text in EthicsApprovals and README.md with the exact wording of the source record.
+	- Renamed the placeholder task label "task" to "sleep" in file names, headers, scans tables and sidecars. The signal data are unchanged.
+	- Added the EEG reference, electrode placement and analog filters from the source record to the *_eeg.json files, and corrected the filter cutoffs in the *_channels.tsv files.
+	- Added the related publication to ReferencesAndLinks.
+
 1.0.15	2026-12-26
 	- Fixed remaining "63 recordings" reference in README.md to 62 and noted that subjects cannot be matched back to upstream filenames without a crosswalk.
 
