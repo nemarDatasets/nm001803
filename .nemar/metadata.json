@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
-  "description": "A BIDS conversion of the DREAM (Dream EEG and Mentation) young-adult sleep EEG dataset from Scarpelli and De Gennaro. It contains 63 participants, each with one BrainVision recording covering the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. Recordings include 19 EEG channels, 1 EOG channel and 1 EMG channel sampled at 128 Hz.",
-  "methods_description": "Sleep EEG was recorded with an Esaote Biomedica VEGA 24 polygraph at 128 Hz, using 19 EEG channels plus EOG and EMG. Each recording is a continuous segment of the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening.",
+  "description": "EEG recordings from 63 young adult participants in the DREAM (Dream EEG and Mentation) sleep study, converted to BIDS from a Figshare deposit. Each recording contains the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. Data include 19 EEG channels, one EOG channel, and one EMG channel sampled at 128 Hz.",
+  "methods_description": "Sleep EEG was recorded with an Esaote Biomedica VEGA 24 polygraph at 128 Hz (19 EEG, 1 EOG, 1 EMG channels). Each segment covers the final 5 minutes of REM or Stage 2 sleep preceding a provoked morning awakening. The original EDF files were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "dreaming"
     },
     {
-      "term": "polysomnography"
+      "term": "young adults"
     },
     {
-      "term": "young adults"
+      "term": "awakening"
     }
   ],
   "related_identifiers": [
@@ -65,5 +65,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5fe4d25d5873b6531eaaa02754379eae68c483424024758f60e2c9932a676ca3"
+  "source_hash": "f3fdadb2a52bee2df16163e513db8edb0b4c7beb11098a70a5a2f9ae04145f0d"
 }
