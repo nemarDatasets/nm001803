@@ -1,47 +1,47 @@
 1.0.17	2026-12-26
-	- Pinned the source version to Figshare release 1 (10.6084/m9.figshare.14899506.v1).
-	- Summarized the three exclusions in aggregate and removed label associations from the release notes.
-	- Corrected recording durations to 300 seconds using the sample count and sampling frequency.
-	- Stored BrainVision headers in Git and regenerated NeuralReport for the 62 sleep recordings.
+  - Pinned the source version to Figshare release 1 (10.6084/m9.figshare.14899506.v1).
+  - Summarized the three exclusions in aggregate and removed label associations from the release notes.
+  - Corrected recording durations to 300 seconds using the sample count and sampling frequency.
+  - Stored BrainVision headers in Git and regenerated NeuralReport for the 62 sleep recordings.
 
 1.0.16	2026-12-26
-	- Corrected README.md: 62 of the 65 source recordings are included; rewrote the source, exclusion, protocol and file sections.
-	- Replaced the paraphrased ethics text in EthicsApprovals and README.md with the exact wording of the source record.
-	- Renamed the placeholder task label "task" to "sleep" in file names, headers, scans tables and sidecars. The signal data are unchanged.
-	- Added the EEG reference, electrode placement and analog filters from the source record to the *_eeg.json files, and corrected the filter cutoffs in the *_channels.tsv files.
-	- Added the related publication to ReferencesAndLinks.
+  - Corrected README.md: 62 of the 65 source recordings are included; rewrote the source, exclusion, protocol and file sections.
+  - Replaced the paraphrased ethics text in EthicsApprovals and README.md with the exact wording of the source record.
+  - Renamed the placeholder task label "task" to "sleep" in file names, headers, scans tables and sidecars. The signal data are unchanged.
+  - Added the EEG reference, electrode placement and analog filters from the source record to the *_eeg.json files, and corrected the filter cutoffs in the *_channels.tsv files.
+  - Added the related publication to ReferencesAndLinks.
 
 1.0.15	2026-12-26
-	- Fixed remaining "63 recordings" reference in README.md to 62 and noted that subjects cannot be matched back to upstream filenames without a crosswalk.
+  - Fixed remaining "63 recordings" reference in README.md to 62 and noted that subjects cannot be matched back to upstream filenames without a crosswalk.
 
 1.0.14	2026-12-26
-	- Removed one damaged recording after identifying sustained noise and a CRC-32 failure. Updated README.md and participants.tsv to reflect the 62 remaining recordings.
-	- Removed unsourced "Sapienza University of Rome" committee name from EthicsApprovals and README.md so the ethics text matches the source record verbatim.
-	- Regenerated derivatives/neuralreport/report.html in regular Git for all 62 clean recordings.
+  - Removed one damaged recording after identifying sustained noise and a CRC-32 failure. Updated README.md and participants.tsv to reflect the 62 remaining recordings.
+  - Removed unsourced "Sapienza University of Rome" committee name from EthicsApprovals and README.md so the ethics text matches the source record verbatim.
+  - Regenerated derivatives/neuralreport/report.html in regular Git for all 62 clean recordings.
 
 1.0.13	2026-12-26
-	- Documented the three damaged ZIP entries and noted that no sub-* to upstream filename crosswalk is retained for de-identification.
+  - Documented the three damaged ZIP entries and noted that no sub-* to upstream filename crosswalk is retained for de-identification.
 
 1.0.12	2026-12-26
-	- Clarified in README.md that 2 of the 3 ZIP-flagged entries had corrupt local headers (omitted, leaving 63 of 65 recordings) and the 3rd entry (trailing CRC-32 warning) is included among the 63 recordings.
+  - Clarified in README.md that 2 of the 3 ZIP-flagged entries had corrupt local headers (omitted, leaving 63 of 65 recordings) and the 3rd entry (trailing CRC-32 warning) is included among the 63 recordings.
 
 1.0.11	2026-12-26
-	- Corrected README.md to state that participants.tsv contains participant_id, age, sex, hand, weight, and height (sleep-stage and dream-recall outcomes remain omitted).
+  - Corrected README.md to state that participants.tsv contains participant_id, age, sex, hand, weight, and height (sleep-stage and dream-recall outcomes remain omitted).
 
 1.0.10	2026-12-26
-	- Removed unused column descriptions from participants.json so it matches the columns present in participants.tsv, and updated README.md version reference to 1.0.10.
+  - Removed unused column descriptions from participants.json so it matches the columns present in participants.tsv, and updated README.md version reference to 1.0.10.
 
 1.0.9	2026-12-26
-	- Clarified in README.md that the 1 Bad CRC-32 error causes 2 cascading header errors in zipfile.testzip() (leaving 63 of 65 recordings included), and noted that sleep-stage and dream-recall outcomes are omitted (retained in upstream Records.csv).
+  - Clarified in README.md that the 1 Bad CRC-32 error causes 2 cascading header errors in zipfile.testzip() (leaving 63 of 65 recordings included), and noted that sleep-stage and dream-recall outcomes are omitted (retained in upstream Records.csv).
 
 1.0.8	2026-12-26
-	- Documented the exact technical reason for the 2 missing upstream recordings in README.md (MD5-verified Dream_YoungAdults.zip fails ZIP integrity checks on 3 of 65 EDF entries: 1 Bad CRC-32 and 2 Bad magic number errors).
+  - Documented the exact technical reason for the 2 missing upstream recordings in README.md (MD5-verified Dream_YoungAdults.zip fails ZIP integrity checks on 3 of 65 EDF entries: 1 Bad CRC-32 and 2 Bad magic number errors).
 
 1.0.7	2026-12-26
-	- Disclosed in README.md that 63 of the 65 upstream recordings are included in this deposit (2 omitted during conversion) and updated the README version reference to 1.0.7.
+  - Disclosed in README.md that 63 of the 65 upstream recordings are included in this deposit (2 omitted during conversion) and updated the README version reference to 1.0.7.
 
 1.0.6	2026-12-26
-	- Corrected Manufacturer from Brain Products to Esaote Biomedica (model VEGA 24) across all sidecar JSON files and README. Regenerated derivatives/neuralreport/report.html.
+  - Corrected Manufacturer from Brain Products to Esaote Biomedica (model VEGA 24) across all sidecar JSON files and README. Regenerated derivatives/neuralreport/report.html.
 
 1.0.5	2026-12-22
   - Updated README.md Directory layout version note to 1.0.5 to match dataset_description.json and CHANGES.
