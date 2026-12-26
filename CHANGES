@@ -1,3 +1,6 @@
+1.0.10	2026-12-26
+	- Removed unused column descriptions from participants.json so it matches the columns present in participants.tsv, and updated README.md version reference to 1.0.10.
+
 1.0.9	2026-12-26
 	- Clarified in README.md that the 1 Bad CRC-32 error causes 2 cascading header errors in zipfile.testzip() (leaving 63 of 65 recordings included), and noted that sleep-stage and dream-recall outcomes are omitted (retained in upstream Records.csv).
 
