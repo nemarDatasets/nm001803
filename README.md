@@ -5,7 +5,7 @@ This BIDS dataset is a conversion of the DeGennaro_YoungAdults EEG sleep dataset
 ## Recording setup
 
 - Participants: 63 (`sub-01` to `sub-63`), one recording each.
-- Recordings: 63 BrainVision EEG recordings (`.vhdr` header, `.vmrk` marker, `.eeg` binary data), 5.2542 hours in total. Note: the upstream Figshare record (`10.6084/m9.figshare.14899506.v1`) contains 65 recordings; 63 were converted and included in this deposit (the upstream MD5-verified Figshare ZIP archive `Dream_YoungAdults.zip`, 36,782,182 bytes, `md5=f4fba4f3b78ce13d54ad424ed2c09aef`, fails `zipfile.testzip()` integrity checks on 3 of the 65 EDF entries: 2 entries had corrupt local-header magic numbers and could not be extracted (omitted, leaving 63 of 65 recordings), while the 3rd entry had a trailing CRC-32 warning after decompression and is included among the 63 converted recordings).
+- Recordings: 63 BrainVision EEG recordings (`.vhdr` header, `.vmrk` marker, `.eeg` binary data), 5.2542 hours in total. Note: the upstream Figshare record (`10.6084/m9.figshare.14899506.v1`) contains 65 recordings; 63 were converted and included in this deposit (the upstream MD5-verified Figshare ZIP archive `Dream_YoungAdults.zip`, 36,782,182 bytes, `md5=f4fba4f3b78ce13d54ad424ed2c09aef`, fails `zipfile.testzip()` integrity checks on 3 of the 65 EDF entries: `DG41.edf` and `DM02.edf` had corrupt local-header magic numbers and could not be extracted (omitted, leaving 63 of 65 recordings), while `DG05.edf` had a trailing CRC-32 warning after decompression and is included among the 63 converted recordings; no `sub-*` to upstream filename crosswalk is retained for de-identification).
 - Channels: 21 per recording (19 EEG channels, 1 EOG channel, and 1 EMG channel).
 - Sampling rate: 128 Hz.
 - Equipment: Esaote Biomedica (VEGA 24), recorded with a VEGA 24 polygraph.
@@ -20,7 +20,7 @@ The protocol of the present study was approved by the local Institutional Ethics
 
 ## Directory layout
 
-- `dataset_description.json`: BIDS dataset metadata (version 1.0.12, CC-BY-4.0, source record pinned to 1.0.0).
+- `dataset_description.json`: BIDS dataset metadata (version 1.0.13, CC-BY-4.0, source record pinned to 1.0.0).
 - `participants.tsv` and `participants.json`: one row per participant (`sub-01` to `sub-63`).
 - `LICENSE`: CC-BY-4.0 license text.
 - `CHANGES`: version history.

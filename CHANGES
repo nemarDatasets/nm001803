@@ -1,3 +1,6 @@
+1.0.13	2026-12-26
+	- Named the 3 ZIP-flagged upstream EDF filenames in README.md (DG41.edf, DM02.edf omitted; DG05.edf included) and noted that no sub-* to upstream filename crosswalk is retained for de-identification.
+
 1.0.12	2026-12-26
 	- Clarified in README.md that 2 of the 3 ZIP-flagged entries had corrupt local headers (omitted, leaving 63 of 65 recordings) and the 3rd entry (trailing CRC-32 warning) is included among the 63 recordings.
 
