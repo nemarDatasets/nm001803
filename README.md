@@ -5,7 +5,7 @@ This BIDS dataset is a conversion of the DeGennaro_YoungAdults EEG sleep dataset
 ## Recording setup
 
 - Participants: 63 (`sub-01` to `sub-63`), one recording each.
-- Recordings: 63 BrainVision EEG recordings (`.vhdr` header, `.vmrk` marker, `.eeg` binary data), 5.2542 hours in total.
+- Recordings: 63 BrainVision EEG recordings (`.vhdr` header, `.vmrk` marker, `.eeg` binary data), 5.2542 hours in total. Note: the upstream Figshare record (`10.6084/m9.figshare.14899506.v1`) contains 65 recordings; 63 were converted and included in this deposit (the remaining 2 upstream recordings were omitted during conversion and are available from the upstream source).
 - Channels: 21 per recording (19 EEG channels, 1 EOG channel, and 1 EMG channel).
 - Sampling rate: 128 Hz.
 - Equipment: Esaote Biomedica (VEGA 24), recorded with a VEGA 24 polygraph.
@@ -20,7 +20,7 @@ The protocol of the present study was approved by the local Institutional Ethics
 
 ## Directory layout
 
-- `dataset_description.json`: BIDS dataset metadata (version 1.0.5, CC-BY-4.0, source record pinned to 1.0.0).
+- `dataset_description.json`: BIDS dataset metadata (version 1.0.7, CC-BY-4.0, source record pinned to 1.0.0).
 - `participants.tsv` and `participants.json`: one row per participant (`sub-01` to `sub-63`).
 - `LICENSE`: CC-BY-4.0 license text.
 - `CHANGES`: version history.

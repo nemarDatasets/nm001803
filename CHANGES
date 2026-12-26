@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+	- Disclosed in README.md that 63 of the 65 upstream recordings are included in this deposit (2 omitted during conversion) and updated the README version reference to 1.0.7.
+
 1.0.6	2026-12-26
 	- Corrected Manufacturer from Brain Products to Esaote Biomedica (model VEGA 24) across all sidecar JSON files and README. Regenerated derivatives/neuralreport/report.html.
 
