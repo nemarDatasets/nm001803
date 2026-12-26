@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
-  "description": "A BIDS conversion of the DREAM (Dream EEG and Mentation) young adult sleep EEG dataset from De Gennaro's group. It contains 62 participants, each with one BrainVision recording of the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. Recordings include 19 EEG channels, EOG and EMG sampled at 128 Hz. Three corrupted upstream recordings were excluded.",
-  "methods_description": "Recordings were acquired with an Esaote Biomedica VEGA 24 polygraph at 128 Hz, with 19 EEG channels, 1 EOG and 1 EMG channel. Each recording is the final 5 minutes of REM or Stage 2 sleep preceding a provoked morning awakening. Source EDF files were converted to BrainVision format.",
+  "description": "Raw BIDS conversion of a sleep EEG dataset from the DREAM (Dream EEG and Mentation) collection, containing 62 young adult participants. Each participant has a roughly 5-minute BrainVision recording of the last minutes of REM or stage 2 sleep before a provoked morning awakening, recorded with 19 EEG channels plus EOG and EMG. The data were collected to study sleep EEG activity related to subsequent dream recall.",
+  "methods_description": "Participants slept in the laboratory for two consecutive nights (adaptation and baseline). Recordings were made with a VEGA 24 polygraph (Esaote Biomedica) at 128 Hz, using 19 10-20 system EEG channels, horizontal EOG and submental EMG, referenced to averaged mastoids. The final 5 minutes of REM or stage 2 sleep before a provoked morning awakening were retained and converted from EDF to BrainVision format without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "dreaming"
     },
     {
       "term": "REM sleep"
     },
     {
-      "term": "pre-awakening"
+      "term": "dream recall"
     },
     {
       "term": "young adults"
@@ -49,6 +47,11 @@
       "identifier": "https://nemar.org/dataset/nm001803",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1523/JNEUROSCI.0412-11.2011",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -69,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8ca9c25bd796cb85519d4d8618c2aed2b01ee9309d3fff2e93e041755d691d64"
+  "source_hash": "e60a10e239cd67ee398df66e8097455fa9c3cc7f9ed4c1409a232abd66748832"
 }
