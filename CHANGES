@@ -1,3 +1,8 @@
+1.0.14	2026-12-26
+	- Removed damaged recording sub-22 (upstream DG05.edf: CRC-32 failure and ~300x noise jumps from 185-315 s); updated participant/recording counts to 62 (5.1665 h total) in README.md and participants.tsv.
+	- Removed unsourced "Sapienza University of Rome" committee name from EthicsApprovals and README.md so the ethics text matches the source record verbatim.
+	- Regenerated derivatives/neuralreport/report.html in regular Git for all 62 clean recordings.
+
 1.0.13	2026-12-26
 	- Named the 3 ZIP-flagged upstream EDF filenames in README.md (DG41.edf, DM02.edf omitted; DG05.edf included) and noted that no sub-* to upstream filename crosswalk is retained for de-identification.
 
