@@ -1,3 +1,9 @@
+1.0.17	2026-12-26
+	- Pinned the source version to Figshare release 1 (10.6084/m9.figshare.14899506.v1).
+	- Summarized the three exclusions in aggregate and removed label associations from the release notes.
+	- Corrected recording durations to 300 seconds using the sample count and sampling frequency.
+	- Stored BrainVision headers in Git and regenerated NeuralReport for the 62 sleep recordings.
+
 1.0.16	2026-12-26
 	- Corrected README.md: 62 of the 65 source recordings are included; rewrote the source, exclusion, protocol and file sections.
 	- Replaced the paraphrased ethics text in EthicsApprovals and README.md with the exact wording of the source record.
@@ -9,12 +15,12 @@
 	- Fixed remaining "63 recordings" reference in README.md to 62 and noted that subjects cannot be matched back to upstream filenames without a crosswalk.
 
 1.0.14	2026-12-26
-	- Removed damaged recording sub-22 (upstream DG05.edf: CRC-32 failure and ~300x noise jumps from 185-315 s); updated participant/recording counts to 62 (5.1665 h total) in README.md and participants.tsv.
+	- Removed one damaged recording after identifying sustained noise and a CRC-32 failure. Updated README.md and participants.tsv to reflect the 62 remaining recordings.
 	- Removed unsourced "Sapienza University of Rome" committee name from EthicsApprovals and README.md so the ethics text matches the source record verbatim.
 	- Regenerated derivatives/neuralreport/report.html in regular Git for all 62 clean recordings.
 
 1.0.13	2026-12-26
-	- Named the 3 ZIP-flagged upstream EDF filenames in README.md (DG41.edf, DM02.edf omitted; DG05.edf included) and noted that no sub-* to upstream filename crosswalk is retained for de-identification.
+	- Documented the three damaged ZIP entries and noted that no sub-* to upstream filename crosswalk is retained for de-identification.
 
 1.0.12	2026-12-26
 	- Clarified in README.md that 2 of the 3 ZIP-flagged entries had corrupt local headers (omitted, leaving 63 of 65 recordings) and the 3rd entry (trailing CRC-32 warning) is included among the 63 recordings.

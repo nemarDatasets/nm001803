@@ -4,7 +4,7 @@
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 128.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 299.9921875,
+  "RecordingDuration": 300.0,
   "RecordingType": "continuous",
   "EEGReference": "averaged mastoids",
   "EEGGround": "n/a",
