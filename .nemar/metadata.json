@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
-  "description": "BIDS conversion of the DREAM (Dream EEG and Mentation) young adult sleep EEG dataset from De Gennaro's group (Sapienza University of Rome). It contains 63 participants, each with a 5-minute continuous BrainVision EEG segment from REM or Stage 2 sleep recorded just before a provoked morning awakening. Recordings include 19 EEG channels plus EOG and EMG, sampled at 128 Hz.",
-  "methods_description": "Sleep EEG was recorded with an Esaote Biomedica VEGA 24 polygraph at 128 Hz, with 19 EEG, 1 EOG, and 1 EMG channel. Each recording covers the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. Sixty-three of the 65 upstream recordings were converted to BIDS, because the upstream archive was partially corrupted.",
+  "description": "A BIDS conversion of the DREAM (Dream EEG and Mentation) young-adult sleep EEG dataset from the De Gennaro laboratory. It contains 63 BrainVision recordings, each covering the final 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. Recordings have 19 EEG channels plus EOG and EMG, sampled at 128 Hz, and total about 5.25 hours.",
+  "methods_description": "Sleep EEG was recorded with a VEGA 24 polygraph (Esaote Biomedica) at 128 Hz using 19 EEG channels, 1 EOG channel and 1 EMG channel. Each recording is the last 5 minutes of REM or Stage 2 sleep preceding a provoked morning awakening. The upstream Figshare record has 65 recordings; 63 were converted to BIDS because 2 archive entries were corrupt.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,23 +15,19 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "sleep"
     },
     {
       "term": "REM sleep"
     },
     {
-      "term": "pre-awakening"
+      "term": "dreaming"
     },
     {
       "term": "young adults"
+    },
+    {
+      "term": "awakening"
     }
   ],
   "related_identifiers": [
@@ -69,5 +65,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "399ce7761e7433f1963ca0f9c5b81ebac1ba1509d700324287ff091d86ba0357"
+  "source_hash": "874049ebb6702fbf8c45c8541f7536f79b62a805be944474503329e50af0705e"
 }
