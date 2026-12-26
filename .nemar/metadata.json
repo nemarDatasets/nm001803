@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_YoungAdults (Scarpelli et al., 2023)",
-  "description": "A BIDS conversion of the DREAM young-adult sleep EEG dataset (DeGennaro_YoungAdults), comprising 63 participants with one BrainVision recording each. Each recording is the final 5 minutes of REM or Stage 2 sleep before a provoked morning awakening, collected for research on dream experience and sleep EEG. Recordings contain 19 EEG, 1 EOG and 1 EMG channel sampled at 128 Hz.",
-  "methods_description": "Sleep EEG was recorded with an Esaote Biomedica VEGA 24 polygraph at 128 Hz with 19 EEG channels, 1 EOG and 1 EMG channel. Each recording covers the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. The data were converted to BrainVision format; 63 of the 65 upstream recordings were retained because two files were corrupt.",
+  "description": "A BIDS conversion of the DREAM (Dream EEG and Mentation) young-adult sleep EEG dataset from De Gennaro's group. It contains 62 participants, each with one BrainVision recording of the last 5 minutes of REM or Stage 2 sleep before a provoked morning awakening. Recordings have 19 EEG channels plus EOG and EMG, sampled at 128 Hz. Sleep-stage labels and dream-recall outcomes are not included.",
+  "methods_description": "Recordings were acquired with an Esaote Biomedica VEGA 24 polygraph at 128 Hz, with 19 EEG channels, 1 EOG channel and 1 EMG channel. Each segment covers the final 5 minutes of REM or Stage 2 sleep preceding a provoked morning awakening. Three corrupted upstream recordings were excluded during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "REM sleep"
     },
     {
-      "term": "Stage 2 sleep"
+      "term": "pre-awakening"
     },
     {
       "term": "young adults"
@@ -69,5 +69,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5523b331019d67504d1c7306b1ddab2fa172e75dd2adfa0ea46084840ebed71e"
+  "source_hash": "1ab38793362a9ef8b17030f6dc4af173a836ce225a3da7b24b2848f035dfb50d"
 }
